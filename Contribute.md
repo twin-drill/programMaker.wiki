@@ -3,7 +3,7 @@
 Fork this repository and add your changes! If you want your code to be in the official release of ProgramMaker, send me a pull request!
 ***
 If you don't want to fork...
-Well, don't be afraid to email me at [3Axesofficial@gmail.com](mailto:3Axesofficial@gmail.com) with your code.
+well, don't be afraid to email me at [3Axesofficial@gmail.com](mailto:3Axesofficial@gmail.com) with your code.
 ***
 Be sure to include:
 * An explanation of your fix or module (I don't need a paragraph, a couple sentences is fine)
