@@ -1,4 +1,4 @@
-### ProgramMaker uses modules to iterate loops, creating code.
+### ProgramMaker uses modules to create code.
 ***
 A Module is an external .py file imported into ProgramMaker and added into a menu iteration.
 This module would:
