@@ -1,5 +1,9 @@
 ### Feel like you have a great module or fix?
 ***
+
+Check out [the contributing guide](https://github.com/3Axes/programMaker/blob/master/CONTRIBUTING.md)
+
+***
 Fork this repository and add your changes! If you want your code to be in the official release of ProgramMaker, send me a pull request!
 ***
 If you don't want to fork...
