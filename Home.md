@@ -1,1 +1,1 @@
-Welcome to the programMaker wiki!
+Welcome to the ProgramMaker wiki!
