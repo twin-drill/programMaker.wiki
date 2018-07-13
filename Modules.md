@@ -8,6 +8,7 @@ This module would:
 ***
 Yes, you can create your own modules.
 If you want to contribute to the official release, check out [the contributing guide](https://github.com/3Axes/programMaker/wiki/Contributing).
+
 You can do this by:
 1. Creating your module (of course) with all of the required elements listed above
 2. Adding `import <module name>` into the beginning of programMaker.py
