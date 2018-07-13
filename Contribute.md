@@ -12,7 +12,7 @@ well, don't be afraid to email me at [3Axesofficial@gmail.com](mailto:3Axesoffic
 Be sure to include:
 * An explanation of your fix or module (I don't need a paragraph, a couple sentences is fine)
 * A list of code that it adds support for or fixes
-* Your code in an attachment 😄 
+* Your code in an attachment
 
 You may receive an email from me with additional inquiries about your code.
 ***
